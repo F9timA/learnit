@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>learnit</title>
+  <link rel="stylesheet" href="assets/style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+
+<body>
+  <header class="header-wrapper">
+    <div class="overlay">
+      <!-- Top Contact Bar -->
+      <div class="container-fluid py-2 top-bar d-flex justify-content-between align-items-center text-white">
+        <div class="contact-info">
+          <i class="fas fa-phone-alt me-2"></i> +92 303 8106775
+        </div>
+        <div class="auth-buttons">
+          <a href="login-signup.html" class="btn-outer-login">
+  <svg class="icon-account" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+    <path d="M12 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 
+    2.24-5 5 2.24 5 5 5zm0 2c-3.33 0-10 
+    1.67-10 5v1h20v-1c0-3.33-6.67-5-10-5z"/>
+  </svg>
+  Login
+</a>
+
+         <a href="login-signup.html" class="btn-outer-signup">
+  <svg class="icon-signup" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+    <path d="M15 12c2.76 0 5-2.24 5-5s-2.24-5-5-5-5 
+    2.24-5 5 2.24 5 5 5zm-9 0c1.66 0 3-1.34 
+    3-3s-1.34-3-3-3-3 1.34-3 3 1.34 
+    3 3 3zm0 2c-2.67 0-8 1.34-8 
+    4v2h8v-2c0-1.33.84-2.67 2-3.5-1.19-.77-1.98-2.09-2-3.5zm9 
+    0c-2.67 0-8 1.34-8 4v2h16v-2c0-2.66-5.33-4-8-4zm6-8v2h-2v2h-2v-2h-2V6h2V4h2v2h2z"/>
+  </svg>
+  Signup
+</a>
+
+        </div>
+      </div>
+
+      <nav class="navbar navbar-expand-lg">
+        <div class="container-fluid navbar-container">
+
+          <div class="navbar-brandlogo">
+             <!-- <img src="assets/assets/images/logo3.png" alt="learnit logo" class="brand-logo-img"> -->
+             <div class="title-header">
+             <h1>learnit!</h1>
+             </div>
+          </div>
+
+          <!-- Mobile Toggler -->
+          <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon" style="filter: invert(1);"></span>
+          </button>
+
+          <!-- Nav Items -->
+          <div class="collapse navbar-collapse" id="navbarNav">
+            <ul class="nav-links">
+              <li class="nav-item"><a class="nav-link" href="index.html">HOME</a></li>
+              <li class="nav-item"><a class="nav-link" href="browse.html">BROWSE</a></li>
+              <!-- <li class="nav-item"><a class="nav-link" href="#">SUBJECTS</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">AUTHORS</a></li> -->
+              <li class="nav-item"><a class="nav-link" href="#">ABOUT</a></li>
+              <li class="nav-item"><a class="nav-link" href="#">CONTACT</a></li>
+            </ul>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Search Bar Section -->
+<div class="search-bar-container">
+  <div class="container">
+    <form class="search-bar d-flex" action="#" method="GET">
+      <input type="text" class="form-control search-input" placeholder="Search notes, subjects, or authors...">
+      <!-- <button class="search-btn"> -->
+      <a href=""><img src="assets/images/searchicon.png" class="search-img"></a>
+<!-- </button> -->
+
+    </form>
+  </div>
+</div>
+
+      <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+  <div class="carousel-inner">
+
+    <!-- Slide 1 -->
+    <div class="carousel-item active bg1">
+      <div class="container d-flex align-items-center justify-content-between hero-slide">
+        <div class="hero-text">
+          <h1 class="fw-bold">Preparing for exams?</h1>
+          <p class="lead">Find notes easily at <span class="text-l">learnit!</span></p>
+          <a href="#browseNotes" class="btn-hero1">Browse Notes</a>
+          <a href="#about" class="btn-hero2">Learn More</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 2 -->
+    <div class="carousel-item bg2">
+      <div class="container d-flex align-items-center justify-content-between hero-slide">
+        <div class="hero-text">
+          <h1 class="fw-bold">Are you a reader?</h1>
+          <p class="lead">Browse novels of your favorite authors!</p>
+          <a href="#subjects" class="btn-hero1">Explore Subjects</a>
+          <a href="#authors" class="btn-hero2">Meet Authors</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide 3 -->
+    <div class="carousel-item bg3">
+      <div class="container d-flex align-items-center justify-content-between hero-slide">
+        <div class="hero-text">
+          <h1 class="fw-bold">Study Smarter, Not Harder</h1>
+          <p class="lead">Organized notes to save your time</p>
+          <a href="#browseNotes" class="btn-hero1">Start Now</a>
+          <a href="#contact" class="btn-hero2">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+  </header>
+
+  
+  <!-- Top Categories/Subjects Section -->
+<section class="top-cat" id="top-cat-section">
+  <div class="top-cat-heading">
+    <div class="bar" id="animatedText"></div>
+  </div>
+
+  <div class="container my-5">
+    <div class="row g-4">
+      <!-- Card 1 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/physics.jpeg" class="card-img-top" alt="Book 1">
+          <div class="card-body text-center">
+            <h5 class="card-title">Physics</h5>
+            <p class="card-text">by Ali Kazmi</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/Calculus.PNG" class="card-img-top" alt="Book 2">
+          <div class="card-body text-center">
+            <h5 class="card-title">Calculus</h5>
+            <p class="card-text">by Faryal Sarmad</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/Biology.PNG" class="card-img-top" alt="Book 3">
+          <div class="card-body text-center">
+            <h5 class="card-title">Biology</h5>
+            <p class="card-text">by Mateen Dogar</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/stats2.PNG" class="card-img-top" alt="Book 4">
+          <div class="card-body text-center">
+            <h5 class="card-title">Statistics</h5>
+            <p class="card-text">by Nuzat Hashmi</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/Geography.PNG" class="card-img-top" alt="Book 5">
+          <div class="card-body text-center">
+            <h5 class="card-title">Geography</h5>
+            <p class="card-text">by Syeda Sheikh</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/History.PNG" class="card-img-top" alt="Book 6">
+          <div class="card-body text-center">
+            <h5 class="card-title">History</h5>
+            <p class="card-text">by Michael Shawn</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 7 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/English.PNG" class="card-img-top" alt="Book 7">
+          <div class="card-body text-center">
+            <h5 class="card-title">English</h5>
+            <p class="card-text">by Hadayatullah Khan</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 8 -->
+      <div class="col-md-3 col-sm-6">
+        <div class="custom-card card h-100">
+          <img src="assets/images/cslogo.PNG" class="card-img-top" alt="Book 8">
+          <div class="card-body text-center">
+            <h5 class="card-title">Computer Science</h5>
+            <p class="card-text">by Abeer Javed</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- Top Authors Section -->
+<section class="authors-section" id="top-authors-section">
+  <div class="top-cat-heading">
+    <div class="bar" id="animatedTextAuthors"></div>
+  </div>
+
+  <div class="authors-rows">
+    <!-- Row 1 -->
+    <div class="authors-row">
+      <div class="author-card">
+        <img src="assets/images/girl.png" alt="Author 1">
+        <div class="author-name">Faryal Sarmad</div>
+        <div class="author-bio">Best selling Calculus notes</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/boy.png" alt="Author 2">
+        <div class="author-name">Michael Shawn</div>
+        <div class="author-bio">History blogger & researcher</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/girl.png" alt="Author 3">
+        <div class="author-name">Nuzat Hashmi</div>
+        <div class="author-bio">Best selling statistics notes</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/boy.png" alt="Author 4">
+        <div class="author-name">Hadayatullah Khan</div>
+        <div class="author-bio">English lecturer, novel writer</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+    </div>
+
+    <!-- Row 2 -->
+    <div class="authors-row">
+      <div class="author-card">
+        <img src="assets/images/boy.png" alt="Author 5">
+        <div class="author-name">Zain Ali</div>
+        <div class="author-bio">Physics content creator</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/girl.png" alt="Author 6">
+        <div class="author-name">Ayesha Khan</div>
+        <div class="author-bio">Top-selling chemistry notes</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/boy.png" alt="Author 7">
+        <div class="author-name">John Carter</div>
+        <div class="author-bio">Technology writer & blogger</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+      <div class="author-card">
+        <img src="assets/images/girl.png" alt="Author 8">
+        <div class="author-name">Maryam Tariq</div>
+        <div class="author-bio">Famous literature researcher</div>
+        <button class="view-profile-btn">View Profile</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Featured Notes Section -->
+<section class="notes-section" id="notes-section">
+  <div class="top-cat-heading">
+    <div class="bar" id="animatedTextNotes"></div>
+  </div>
+
+  <!-- Free Notes -->
+<div class="notes-block">
+  <div class="notes-row flex-row">
+    <div class="note-card">
+      <img src="assets/images/Calculus.PNG" alt="Calculus Notes">
+      <div class="note-title">Calculus Basics
+      <p class="note-desc">Limits, derivatives & integrals summarized for beginners.</p>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <img src="assets/images/stats2.PNG" alt="Statistics Notes">
+      <div class="note-title">Intro to Statistics
+      <p class="note-desc">Data types, measures of central tendency & charts.</p>
+      </div>
+    </div>
+
+    <div class="note-card">
+      <img src="assets/images/History.PNG" alt="History Notes">
+      <div class="note-title">History Summary
+      <p class="note-desc">Concise notes on world wars and key revolutions.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Buttons Row (aligned under each card) -->
+  <div class="all-free-btns">
+    <a href="#" class="btn-notes">Download Free</a>
+    <a href="#" class="btn-notes">Download Free</a>
+    <a href="#" class="btn-notes">Download Free</a>
+  </div>
+</div>
+
+  <!-- Paid Notes -->
+  <div class="notes-block">
+    <div class="notes-row flex-row">
+      <div class="note-card">
+        <img src="assets/images/Calculus.PNG" alt="Advanced Calculus">
+        <div class="note-title">Advanced Calculus
+        <p class="note-desc">Step-by-step solved exercises and complete theory.</p>
+        </div>
+      </div>
+
+      <div class="note-card">
+        <img src="assets/images/Biology.PNG" alt="Biology Notes">
+        <div class="note-title">Biology Complete
+        <p class="note-desc">Diagrams, MCQs & detailed notes for exams.</p>
+        </div>
+      </div>
+
+      <div class="note-card">
+        <img src="assets/images/English.PNG" alt="English Literature">
+        <div class="note-title">English Literature.
+        <p class="note-desc">Novel summaries, poetry analysis & essays.</p>
+        </div>
+      </div>
+    </div>
+    <!-- Buttons Row (aligned under each card) -->
+  <div class="all-free-btns">
+    <a href="#" class="btn-notes">Download Free</a>
+    <a href="#" class="btn-notes">Download Free</a>
+    <a href="#" class="btn-notes">Download Free</a>
+  </div>
+</div>
+  </div>
+</section>
+
+<!-- About Us Section -->
+<section class="about-section" id="about-section">
+  <div class="top-cat-heading">
+    <div class="bar" id="animatedTextAbout"></div>
+  </div>
+
+  <div class="about-container">
+    <div class="about-box">
+      <img src="assets/images/book.png" alt="Icon 1" class="about-icon">
+      <p>We provide notes for a lot of subjects for every grade student. Moreover students can get both paid and free notes and make their learning experience better. It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+    </div>
+
+    <div class="about-box">
+      <img src="assets/images/dashboard.png" alt="Icon 2" class="about-icon">
+      <p>We provide notes for a lot of subjects for every grade student. Moreover students can get both paid and free notes and make their learning experience better. It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+    </div>
+
+    <div class="about-box">
+      <img src="assets/images/novel.png" alt="Icon 3" class="about-icon">
+      <p>We provide notes for a lot of subjects for every grade student. Moreover students can get both paid and free notes and make their learning experience better. It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+    </div>
+
+    <div class="about-box">
+      <img src="assets/images/author.png" alt="Icon 4" class="about-icon">
+      <p>We provide notes for a lot of subjects for every grade student. Moreover students can get both paid and free notes and make their learning experience better. It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout.</p>
+    </div>
+  </div>
+</section>
+
+
+<!-- Footer Section -->
+<footer class="footer">
+  <div class="footer-container">
+    <!-- Left Section -->
+    <div class="footer-brand">
+      <h2 class="footer-title">learnit!</h2>
+      <p class="footer-desc">Smarter learning, simplified.<div class="footer-social">
+      <a href="#"><i class="fab fa-facebook-f"></i></a>
+      <a href="#"><i class="fab fa-twitter"></i></a>
+      <a href="#"><i class="fab fa-instagram"></i></a>
+      <a href="#"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+      </p>  
+    </div>
+
+    <!-- Middle Section -->
+    <div class="footer-links">
+      <a href="#">About Us</a>
+      <a href="#">Contact Us</a>
+      <a href="#">Copyright</a>
+      <a href="#">Privacy Policy</a>
+      <a href="#">Terms & Conditions</a>
+      <a href="#">FAQ</a>
+      <a href="#">Cookie Policy</a>
+    </div>
+
+    <!-- Right Section -->
+    <div class="footer-newsletter">
+      <h4>Subscribe to our Newsletter</h4>
+      <form class="newsletter-form">
+        <input type="email" placeholder="Enter your email" required>
+        <button type="submit">Subscribe</button>
+      </form>
+
+      <div class="container text-center">
+    <h2 class="cta-title">Join the learnit club now!</h2>
+    <p class="cta-desc">
+      Here, lots of students and authors come and get benefits.
+    </p>
+    <div class="buttons">
+    <div class="button-signup"><a href="login-signup.html">Join</a></div>
+    <div class="button-login">Already a member</div>
+    </div>
+    </div>
+    </div>
+    
+  </div>
+
+  <!-- Bottom Bar -->
+  <div class="footer-bottom">
+    <p>© 2025 learnit. All rights reserved.</p>
+  </div>
+</footer>
+
+<script src="index.js">
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Learnit! - Login / Signup</title>
+  <link rel="stylesheet" href="assets/auth.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <script src="https://kit.fontawesome.com/a2d9d6a64b.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+  <div class="page-wrapper">
+
+    <!-- LEFT SIDE CONTENT -->
+    <div class="left-section">
+      <h1 class="welcome-title">Welcome to <br><span>learnit!</span></h1>
+
+      <p class="welcome-text">
+        Learnit is your personalized learning companion,   
+        designed to help <br>you grow, study smarter, and achieve every goal  
+        one step at a time.
+      </p>
+
+      <div class="social-icons">
+        <i class="fab fa-facebook"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-linkedin"></i>
+      </div>
+    </div>
+
+    <!-- RIGHT SIDE FORM -->
+    <div class="right-section">
+
+      <div class="tabs">
+        <button class="tab active" id="login-tab">Login</button>
+        <button class="tab" id="signup-tab">Sign Up</button>
+      </div>
+
+      <!-- Login Form -->
+      <form id="login-form" class="form active">
+        <label>Email Address</label>
+        <input type="email" required />
+
+        <label>Password</label>
+        <input type="password" required />
+
+        <div class="remember-row">
+          <input type="checkbox" id="remember">
+          <label for="remember">Remember me</label>
+        </div>
+
+        <button type="submit">Login</button>
+
+        <p class="switch-text1">Don’t have an account?  
+          <a href="#" id="switchToSignup">Sign up</a>
+        </p>
+      </form>
+
+      <!-- Signup Form -->
+      <form id="signup-form" class="form">
+        <label>Full Name</label>
+        <input type="text" required />
+
+        <label>Email</label>
+        <input type="email" required />
+
+        <label>Password</label>
+        <input type="password" required />
+
+        <label>Confirm Password</label>
+        <input type="password" required />
+
+        <button type="submit">Create Account</button>
+
+        <p class="switch-text2">Already have an account?  
+          <a href="#" id="switchToLogin">Login</a>
+        </p>
+      </form>
+
+    </div>
+  </div>
+
+  <script>
+    const loginTab = document.getElementById("login-tab");
+    const signupTab = document.getElementById("signup-tab");
+    const loginForm = document.getElementById("login-form");
+    const signupForm = document.getElementById("signup-form");
+
+    loginTab.addEventListener("click", () => {
+      loginTab.classList.add("active");
+      signupTab.classList.remove("active");
+      loginForm.classList.add("active");
+      signupForm.classList.remove("active");
+    });
+
+    signupTab.addEventListener("click", () => {
+      signupTab.classList.add("active");
+      loginTab.classList.remove("active");
+      signupForm.classList.add("active");
+      loginForm.classList.remove("active");
+    });
+
+    document.getElementById("switchToSignup").addEventListener("click", (e) => {
+      e.preventDefault();
+      signupTab.click();
+    });
+
+    document.getElementById("switchToLogin").addEventListener("click", (e) => {
+      e.preventDefault();
+      loginTab.click();
+    });
+  </script>
+
+</body>
+</html>
